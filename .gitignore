@@ -1,0 +1,25 @@
+archive
+archive.zip
+__pycache__
+.vs
+backbones
+data
+lib
+save
+tensorboard
+video
+untitled0.py 
+untitled1.py
+train.ipynb
+train - Copy.ipynb
+
+ckpt_epoch_1.pth
+ckpt_epoch_2.pth
+ckpt_epoch_3.pth
+ckpt_epoch_4.pth
+ckpt_epoch_5.pth
+ckpt_epoch_6.pth
+ckpt_epoch_7.pth
+ckpt_epoch_8.pth
+shape_predictor_68_face_landmarks.dat
+last.pth

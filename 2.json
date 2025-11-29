@@ -1,0 +1,10 @@
+[
+  {
+    "video_name": "138_142",
+    "pred_label": "FAKE"
+  },
+  {
+    "video_name": "185",
+    "pred_label": "REAL"
+  }
+]

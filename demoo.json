@@ -1,0 +1,42 @@
+[
+  {
+    "video_name": "150",
+    "pred_label": "REAL"
+  },
+  {
+    "video_name": "151_225",
+    "pred_label": "FAKE"
+  },
+  {
+    "video_name": "152",
+    "pred_label": "REAL"
+  },
+  {
+    "video_name": "153",
+    "pred_label": "REAL"
+  },
+  {
+    "video_name": "154_386",
+    "pred_label": "FAKE"
+  },
+  {
+    "video_name": "155",
+    "pred_label": "FAKE"
+  },
+  {
+    "video_name": "156",
+    "pred_label": "REAL"
+  },
+  {
+    "video_name": "165_137",
+    "pred_label": "REAL"
+  },
+  {
+    "video_name": "174_964",
+    "pred_label": "FAKE"
+  },
+  {
+    "video_name": "193_030",
+    "pred_label": "FAKE"
+  }
+]
